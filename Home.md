@@ -1,9 +1,9 @@
 Welcome to the bingbing_soundpack wiki!
-冰冰冰 · 受击音效  |  Minecraft Java 1.21.11
+冰冰冰 · 受击音效  |  Minecraft Java 1.21.11-1.21
 =================================================
 
 【安装】
-把 "冰冰冰受击音效-1.21.11.zip" 整个丢进
+把 "冰冰冰受击音效-{版本}.zip" 整个丢进
   .minecraft\resourcepacks\
 然后在游戏里：选项 → 资源包 → 把本包拖到右侧启用。
 
@@ -13,5 +13,3 @@ Welcome to the bingbing_soundpack wiki!
 - 通过 assets/minecraft/sounds.json 中
   "entity.player.hurt": { "replace": true, ... }
   精准替换，不会覆盖/破坏原版其他音效，也不会影响模组音效。
-
-【兼容版本】1.21.11-1.21.10都适用
